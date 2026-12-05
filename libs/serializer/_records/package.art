@@ -48,14 +48,8 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
+**Dependency Set:**
 
-- Runtime:
-  - `@art-md/primitives`
-  - `@art-md/constructs`
-  - `mdast-util-to-markdown` @ `2.0.0`
-
-- Dev:
-  - Package Dependency Set: Solid Lib Development
+- Dependency Set: Vitest
 
 **License:** License: Noodlestan 2026 MIT

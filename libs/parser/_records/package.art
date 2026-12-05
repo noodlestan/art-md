@@ -54,12 +54,8 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
+**Dependency Set:**
 
-- Runtime:
-  - `@art-md/primitives`
-  - `@art-md/constructs`
-  - `mdast-util-from-markdown` @ `^2.1.0` — Generates mdast from MD.
-  - `unist-util-visit` @ `^5.0.0` — mdast traversing.
+- Dependency Set: Vitest
 
 **License:** License: Noodlestan 2026 MIT

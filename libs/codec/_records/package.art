@@ -50,12 +50,8 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
+**Dependency Set:**
 
-- Runtime:
-  - `@art-md/primitives`
-  - `@art-md/constructs`
-  - `@art-md/parser`
-  - `@art-md/serializer`
+- Dependency Set: Vitest
 
 **License:** License: Noodlestan 2026 MIT

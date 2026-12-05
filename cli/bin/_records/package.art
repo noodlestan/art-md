@@ -48,13 +48,9 @@
 
 **PackageFile:** `package.json`
 
-**Dependencies:**
+**Dependency Set:**
 
-- Runtime:
-  - `@art-md/codec`
-  - `@art-md/primitives`
-  - `commander`
-- Dev:
-  - Package Dependency Set: Cli Development
+- Dependency Set: Commander CLI
+- Dependency Set: Vitest
 
 **License:** License: Noodlestan 2026 MIT

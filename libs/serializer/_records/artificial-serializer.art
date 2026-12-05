@@ -18,10 +18,8 @@
 
 **Language:** Typescript
 
-**Dependencies:**
+**Dependency Set:**
 
-- Runtime:
-  - `@art-md/primitives`
-  - `@art-md/constructs`
+- Dependency Set: Vitest
 
 **PackageFile:** package.json
