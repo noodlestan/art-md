@@ -1,6 +1,6 @@
 {
   "name": "@art-md/serializer",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Serializes Art AST back to markdown.",
   "keywords": [
     "library",
@@ -50,11 +50,11 @@
     "test:ci": "vitest run --coverage",
     "test:watch": "vitest",
     "extract": "tsx scripts/extract.ts",
-    "ci": "npm run lint && npm run build && npm run test:ci"
+    "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "dependencies": {
-    "@art-md/primitives": "0.0.8",
-    "@art-md/constructs": "0.0.8",
+    "@art-md/primitives": "0.0.9",
+    "@art-md/constructs": "0.0.9",
     "mdast-util-to-markdown": "2.1.0"
   },
   "devDependencies": {

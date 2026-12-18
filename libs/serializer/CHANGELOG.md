@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Dependency pins** — depends on `@art-md/primitives@0.0.9` and `@art-md/constructs@0.0.9`.
+
 ## 0.0.7
 
 ### Added
