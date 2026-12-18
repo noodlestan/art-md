@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Test helpers** – Import construct types from the public `@art-md/constructs` surface instead of `src/factories` paths; publish only `src/test/helpers` instead of the whole `src/`.
+- **Dependency pins** — depends on `@art-md/primitives@0.0.9`.
+
 ## 0.0.8
 
 ### Added

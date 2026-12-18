@@ -2,7 +2,7 @@
  * @fixture FieldInline of factory`libs/constructs/src/constructs/FieldInline/private/factory/createFieldInline.ts`
  */
 
-import type { FieldInline, Tag } from '../../../../factories/index.js';
+import type { FieldInline, Tag } from '@art-md/constructs';
 
 export const makeFieldInlineMock = (options?: {
 	name?: string;

@@ -1,10 +1,11 @@
-import { nodePositionMock } from '@art-md/primitives/test-helpers/index.js';
 import { describe, expect, it, vi } from 'vitest';
 
 import { createArtDocumentFromNode } from './createArtDocumentFromNode.js';
 
 vi.mock('@art-md/primitives', async () => {
 	const actual = await import('@art-md/primitives');
+	const { nodePositionMock } =
+		await import('@art-md/primitives/test-helpers/parser/nodePositionMock.js');
 	return {
 		...actual,
 		...nodePositionMock(),

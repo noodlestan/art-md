@@ -2,7 +2,7 @@
  * @fixture SectionBlock of factory`libs/constructs/src/constructs/SectionBlock/factory/createSectionBlock.ts`
  */
 
-import type { SectionBlock, Tag } from '../../../../factories/index.js';
+import type { SectionBlock, Tag } from '@art-md/constructs';
 
 export const makeSectionBlockFixture = (options?: {
 	name?: string;

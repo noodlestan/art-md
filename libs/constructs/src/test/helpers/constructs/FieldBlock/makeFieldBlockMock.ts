@@ -2,7 +2,7 @@
  * @fixture FieldBlock of factory`libs/constructs/src/constructs/FieldBlock/private/factory/createFieldBlock.ts`
  */
 
-import type { FieldBlock, Tag } from '../../../../factories/index.js';
+import type { FieldBlock, Tag } from '@art-md/constructs';
 
 export const makeFieldBlockMock = (options?: {
 	name?: string;

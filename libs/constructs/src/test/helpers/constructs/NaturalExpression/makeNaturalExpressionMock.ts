@@ -2,7 +2,7 @@
  * @fixture NaturalExpression of factory`libs/constructs/src/constructs/NaturalExpression/private/factory/createNaturalExpression.ts`
  */
 
-import type { NaturalExpression } from '../../../../factories/index.js';
+import type { NaturalExpression } from '@art-md/constructs';
 
 export const makeNaturalExpressionMock = (options?: {
 	type?: string;
