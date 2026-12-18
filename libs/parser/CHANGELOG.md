@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Test helpers** – `createDocumentVisitContextMock` replicates the internal `DocumentVisitContext` shape from public `@art-md/primitives` types instead of importing `src/private`; publish only `src/test/helpers` instead of the whole `src/`.
+- **Exact dependency pins** — depends on `@art-md/primitives@0.0.9` and `@art-md/constructs@0.0.9`.
+
 ## 0.0.8
 
 ### Changed

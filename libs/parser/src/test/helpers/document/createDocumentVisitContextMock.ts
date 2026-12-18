@@ -1,7 +1,11 @@
+import type { ArtDocument, ParserVisitContext } from '@art-md/primitives';
 import { makeDocumentMock } from '@art-md/primitives/test-helpers/index.js';
 import { vi } from 'vitest';
 
-import type { DocumentVisitContext } from '../../../private/index.js';
+// DocumentVisitContext is internal to @art-md/parser (src/private/types.ts) and deliberately
+// not exported; replicate its shape from public types so this helper never depends on
+// unpublished src/.
+type DocumentVisitContext = ParserVisitContext & { construct: ArtDocument };
 
 /**
  * Builds a {@link DocumentVisitContext} for exercising `buildDocument` in

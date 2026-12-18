@@ -1,6 +1,6 @@
 {
   "name": "@art-md/parser",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Parses context files and art modules into structured representations.",
   "keywords": [
     "library",
@@ -25,7 +25,7 @@
     "access": "public"
   },
   "files": [
-    "src",
+    "src/test/helpers",
     "dist",
     "README.md",
     "LICENSE-MIT",
@@ -56,11 +56,11 @@
     "test:watch": "vitest",
     "extract": "tsx scripts/extract.ts",
     "prepack": "npm run extract",
-    "ci": "npm run lint && npm run build && npm run test:ci"
+    "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "dependencies": {
-    "@art-md/primitives": "0.0.8",
-    "@art-md/constructs": "0.0.8",
+    "@art-md/primitives": "0.0.9",
+    "@art-md/constructs": "0.0.9",
     "mdast-util-from-markdown": "2.1.0",
     "unist-util-visit": "5.2.0"
   },
