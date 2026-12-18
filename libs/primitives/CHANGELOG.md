@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Test helpers** – Import document, construct, and parser-context types (and `createParseContext`) from the public `@art-md/primitives` surface instead of `src/` paths; publish only `src/test/helpers` instead of the whole `src/`.
+
 ## 0.0.8
 
 ### Added

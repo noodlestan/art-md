@@ -1,6 +1,6 @@
 {
   "name": "@art-md/primitives",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Foundational types and utilities for Art modules.",
   "keywords": [
     "library",
@@ -23,7 +23,7 @@
     "access": "public"
   },
   "files": [
-    "src",
+    "src/test/helpers",
     "dist",
     "README.md",
     "LICENSE-MIT",
@@ -53,7 +53,7 @@
     "test:ci": "vitest run --coverage",
     "test:watch": "vitest",
     "extract": "tsx scripts/extract.ts",
-    "ci": "npm run lint && npm run build && npm run test:ci"
+    "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "devDependencies": {
     "@noodlestan/purrfiles-extract": "0.0.1",

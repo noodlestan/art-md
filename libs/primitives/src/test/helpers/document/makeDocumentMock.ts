@@ -1,5 +1,4 @@
-import type { ConstructBase } from '../../../constructs/index.js';
-import type { ArtDocument } from '../../../document/index.js';
+import type { ArtDocument, ConstructBase } from '@art-md/primitives';
 
 export const makeDocumentMock = <T extends ConstructBase = never>(options?: {
 	children?: T[];

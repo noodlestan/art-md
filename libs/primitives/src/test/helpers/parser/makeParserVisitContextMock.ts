@@ -1,7 +1,7 @@
+import { createParseContext } from '@art-md/primitives';
+import type { ParserVisitContext } from '@art-md/primitives';
 import { vi } from 'vitest';
 
-import { createParseContext } from '../../../parser/context/index.js';
-import type { ParserVisitContext } from '../../../parser/context/types.js';
 import { makeDocumentMock } from '../document/makeDocumentMock.js';
 
 export const makeParserVisitContextMock = (options?: {
