@@ -1,6 +1,6 @@
 {
   "name": "@art-md/codec",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "description": "Configurable Art MD codec: parse and serialize Art MD",
   "keywords": [
     "library",
@@ -52,13 +52,13 @@
     "test:ci": "vitest run --coverage",
     "test:watch": "vitest",
     "extract": "tsx scripts/extract.ts",
-    "ci": "npm run lint && npm run build && npm run test:ci"
+    "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "dependencies": {
-    "@art-md/primitives": "0.0.8",
-    "@art-md/constructs": "0.0.8",
-    "@art-md/parser": "0.0.8",
-    "@art-md/serializer": "0.0.7"
+    "@art-md/primitives": "0.0.9",
+    "@art-md/constructs": "0.0.9",
+    "@art-md/parser": "0.0.9",
+    "@art-md/serializer": "0.0.8"
   },
   "devDependencies": {
     "@noodlestan/purrfiles-extract": "0.0.1",

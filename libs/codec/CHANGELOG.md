@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Dependency pins** — depends on `@art-md/primitives@0.0.9`, `@art-md/constructs@0.0.9`, `@art-md/parser@0.0.9`, and `@art-md/serializer@0.0.8`.
+
 ## 0.0.6
 
 ### Added
