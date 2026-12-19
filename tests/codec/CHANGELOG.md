@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Exact dependency pins** — depends on `@art-md/codec@0.0.7`.
+
 ## 0.0.2
 
 ### Changed
