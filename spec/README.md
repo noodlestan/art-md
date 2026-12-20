@@ -57,6 +57,8 @@ This material is not part of the specification package and does not represent th
 - **$** `npm run lint` — Check formatting, lint, and type check
 - **$** `npm run lint:fix` — Fix formatting and lint issues
 
-## Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
+## License
 
-Published under a [MIT license](https://noodlestan.mit-license.org/).
+Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
+
+Published under an [MIT license](https://noodlestan.mit-license.org/).

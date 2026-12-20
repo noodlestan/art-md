@@ -152,4 +152,4 @@ Run from this package directory:
 
 Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
 
-Published under a [MIT license](https://noodlestan.mit-license.org/).
+Published under an [MIT license](https://noodlestan.mit-license.org/).
