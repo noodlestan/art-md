@@ -1,5 +1,5 @@
 /**
- * @mocks tagToMdast() from `src/serializers/tags`
+ * @mocks tagToMdast() from `src/private/tags`
  */
 
 import { vi } from 'vitest';

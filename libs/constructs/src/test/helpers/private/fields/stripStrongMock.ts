@@ -1,5 +1,5 @@
 /**
- * @mocks stripStrong()  from `src/parsers/fields`
+ * @mocks stripStrong()  from `src/private/fields`
  */
 
 import { vi } from 'vitest';

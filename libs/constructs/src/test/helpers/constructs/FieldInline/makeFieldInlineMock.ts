@@ -1,5 +1,5 @@
 /**
- * @fixture FieldInline of factory`libs/constructs/src/constructs/FieldInline/private/factory/createFieldInline.ts`
+ * @fixture FieldInline of factory`libs/constructs/src/constructs/FieldInline/factory/createFieldInline.ts`
  */
 
 import type { FieldInline, Tag } from '@art-md/constructs';

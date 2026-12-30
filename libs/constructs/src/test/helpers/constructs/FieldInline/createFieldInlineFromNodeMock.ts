@@ -1,5 +1,5 @@
 /**
- * @mocks createFieldInlineFromNode() from `src/constructs/FieldInline/private/helpers`
+ * @mocks createFieldInlineFromNode() from `src/constructs/FieldInline/parser/private/helpers`
  */
 
 import { vi } from 'vitest';

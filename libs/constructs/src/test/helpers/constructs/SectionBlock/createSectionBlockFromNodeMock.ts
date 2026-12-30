@@ -1,5 +1,5 @@
 /**
- * @mocks createSectionBlockFromNode() from `src/constructs/SectionBlock/private/helpers`
+ * @mocks createSectionBlockFromNode() from `src/constructs/SectionBlock/parser/private/helpers`
  */
 
 import { vi } from 'vitest';

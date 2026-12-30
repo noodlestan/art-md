@@ -1,5 +1,5 @@
 /**
- * @mocks createFieldBlockFromNode() from `src/constructs/FieldBlock/private/helpers`
+ * @mocks createFieldBlockFromNode() from `src/constructs/FieldBlock/parser/private/helpers`
  */
 
 import { vi } from 'vitest';

@@ -1,5 +1,5 @@
 /**
- * @mocks extractTags() from `src/parsers/tags`
+ * @mocks extractTags() from `src/private/tags`
  */
 
 import { vi } from 'vitest';

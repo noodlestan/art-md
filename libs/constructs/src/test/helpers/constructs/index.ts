@@ -7,6 +7,7 @@ export * from './FieldInline/makeFieldInlineFixture.js';
 export * from './NaturalBlock/createNaturalBlockFromNodeMock.js';
 export * from './NaturalBlock/createNaturalBlockMock.js';
 export * from './NaturalBlock/makeNaturalBlockFixture.js';
+export * from './NaturalExpression/createNaturalExpressionFromNodeMock.js';
 export * from './NaturalExpression/makeNaturalExpressionFixture.js';
 export * from './SectionBlock/createSectionBlockFromNodeMock.js';
 export * from './SectionBlock/createSectionBlockMock.js';

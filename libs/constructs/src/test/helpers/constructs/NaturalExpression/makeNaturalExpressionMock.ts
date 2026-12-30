@@ -1,5 +1,5 @@
 /**
- * @fixture NaturalExpression of factory`libs/constructs/src/constructs/NaturalExpression/private/factory/createNaturalExpression.ts`
+ * @fixture NaturalExpression of factory`libs/constructs/src/constructs/NaturalExpression/factory/createNaturalExpression.ts`
  */
 
 import type { NaturalExpression } from '@art-md/constructs';

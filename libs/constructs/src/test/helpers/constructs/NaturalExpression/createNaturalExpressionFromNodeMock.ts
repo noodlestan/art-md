@@ -1,5 +1,5 @@
 /**
- * @mocks createNaturalExpressionFromNode() from `src/parsers/NaturalExpression/private/helpers`
+ * @mocks createNaturalExpressionFromNode() from `src/constructs/NaturalExpression/parser`
  */
 
 import { vi } from 'vitest';

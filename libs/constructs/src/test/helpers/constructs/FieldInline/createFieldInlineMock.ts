@@ -1,5 +1,5 @@
 /**
- * @mocks createFieldInline() from `src/constructs/FieldInline/private/factory`
+ * @mocks createFieldInline() from `src/constructs/FieldInline/factory`
  */
 
 import { vi } from 'vitest';

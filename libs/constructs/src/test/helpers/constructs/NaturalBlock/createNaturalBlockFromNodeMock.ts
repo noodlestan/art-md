@@ -1,5 +1,5 @@
 /**
- * @mocks createNaturalBlockFromNode() from `src/constructs/NaturalBlock/private/helpers`
+ * @mocks createNaturalBlockFromNode() from `src/constructs/NaturalBlock/parser/private/helpers`
  */
 
 import { vi } from 'vitest';

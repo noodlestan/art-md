@@ -1,5 +1,5 @@
 /**
- * @mocks createFieldBlock() from `src/constructs/FieldBlock/private/factory`
+ * @mocks createFieldBlock() from `src/constructs/FieldBlock/factory`
  */
 
 import { vi } from 'vitest';

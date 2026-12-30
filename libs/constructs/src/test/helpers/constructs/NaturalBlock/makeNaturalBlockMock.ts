@@ -1,5 +1,5 @@
 /**
- * @fixture NaturalBlock of factory`libs/constructs/src/constructs/NaturalBlock/private/factory/createNaturalBlock.ts`
+ * @fixture NaturalBlock of factory`libs/constructs/src/constructs/NaturalBlock/factory/createNaturalBlock.ts`
  */
 
 import type { NaturalBlock, Tag } from '@art-md/constructs';

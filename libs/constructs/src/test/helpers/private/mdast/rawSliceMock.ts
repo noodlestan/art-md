@@ -1,5 +1,5 @@
 /**
- * @mocks rawSlice() from `src/parsers/mdast`
+ * @mocks rawSlice() from `src/private/mdast`
  */
 
 import { vi } from 'vitest';

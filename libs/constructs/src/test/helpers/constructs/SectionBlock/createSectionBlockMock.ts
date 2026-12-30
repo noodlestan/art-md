@@ -1,5 +1,5 @@
 /**
- * @mocks createSectionBlock() from `src/constructs/SectionBlock/private/factory`
+ * @mocks createSectionBlock() from `src/constructs/SectionBlock/factory`
  */
 
 import { vi } from 'vitest';
