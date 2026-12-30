@@ -3,7 +3,7 @@ import type { Heading } from 'mdast';
 import { fromMarkdown } from 'mdast-util-from-markdown';
 import { describe, expect, it, vi } from 'vitest';
 
-import { createSectionBlock } from '../../../../../factories/index.js';
+import { createSectionBlock } from '../../../index.js';
 
 import { createSectionBlockFromNode } from './createSectionBlockFromNode.js';
 

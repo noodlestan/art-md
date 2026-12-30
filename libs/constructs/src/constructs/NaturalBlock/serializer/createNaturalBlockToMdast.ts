@@ -1,9 +1,9 @@
 import type { Node } from 'mdast';
 import { fromMarkdown } from 'mdast-util-from-markdown';
 
-import type { NaturalBlock } from '../../../factories/index.js';
-import { tagsToMdast } from '../../../serializer/tags/index.js';
+import { tagsToMdast } from '../../../private/tags/index.js';
 import type { ConstructSerializer } from '../../types.js';
+import type { NaturalBlock } from '../index.js';
 
 /**
  * Creates the `NaturalBlock` serializer, which parses the block's value with

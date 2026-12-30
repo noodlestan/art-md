@@ -1,6 +1,6 @@
 import { type MdastNode, nodePosition } from '@art-md/primitives';
 
-import type { NaturalExpression } from '../../../factories/index.js';
+import type { NaturalExpression } from '../index.js';
 
 /**
  * Creates a `NaturalExpression` from an mdast node, folding leftover node

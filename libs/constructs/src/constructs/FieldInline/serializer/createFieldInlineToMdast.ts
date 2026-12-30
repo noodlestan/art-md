@@ -1,8 +1,8 @@
 import type { Node } from 'mdast';
 
-import type { FieldInline } from '../../../factories/index.js';
-import { tagsToMdast } from '../../../serializer/tags/index.js';
+import { tagsToMdast } from '../../../private/tags/index.js';
 import type { ConstructSerializer } from '../../types.js';
+import type { FieldInline } from '../index.js';
 
 /**
  * Creates the `FieldInline` serializer, which emits a strong label paragraph

@@ -1,6 +1,6 @@
 import type { Paragraph } from 'mdast';
 
-import { isFieldStrong } from '../../../../../parser/fields/index.js';
+import { isFieldStrong } from '../../../../../private/fields/index.js';
 import type { ConstructProcessor } from '../../../../types.js';
 import { createFieldInlineFromNode } from '../helpers/createFieldInlineFromNode.js';
 

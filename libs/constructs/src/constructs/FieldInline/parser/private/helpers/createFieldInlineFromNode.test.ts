@@ -2,7 +2,7 @@ import { makeParserVisitContextMock } from '@art-md/primitives/test-helpers/inde
 import { fromMarkdown } from 'mdast-util-from-markdown';
 import { describe, expect, it, vi } from 'vitest';
 
-import { createFieldInline } from '../../../../../factories/index.js';
+import { createFieldInline } from '../../../index.js';
 
 import { createFieldInlineFromNode } from './createFieldInlineFromNode.js';
 

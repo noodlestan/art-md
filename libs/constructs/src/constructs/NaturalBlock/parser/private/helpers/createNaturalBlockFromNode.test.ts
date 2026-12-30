@@ -3,7 +3,7 @@ import type { Node } from 'mdast';
 import { fromMarkdown } from 'mdast-util-from-markdown';
 import { describe, expect, it, vi } from 'vitest';
 
-import { createNaturalBlock } from '../../../../../factories/index.js';
+import { createNaturalBlock } from '../../../index.js';
 
 import { createNaturalBlockFromNode } from './createNaturalBlockFromNode.js';
 

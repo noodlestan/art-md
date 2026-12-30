@@ -2,10 +2,10 @@ import type { ParserVisitContext } from '@art-md/primitives';
 import { nodePosition } from '@art-md/primitives';
 import type { Paragraph, Strong } from 'mdast';
 
-import { type FieldBlock, createFieldBlock } from '../../../../../factories/index.js';
-import { stripStrong } from '../../../../../parser/fields/index.js';
-import { rawSlice } from '../../../../../parser/mdast/index.js';
-import { extractTags } from '../../../../../parser/tags/index.js';
+import { stripStrong } from '../../../../../private/fields/index.js';
+import { rawSlice } from '../../../../../private/mdast/index.js';
+import { extractTags } from '../../../../../private/tags/index.js';
+import { type FieldBlock, createFieldBlock } from '../../../index.js';
 
 export function createFieldBlockFromNode(
 	paragraph: Paragraph,

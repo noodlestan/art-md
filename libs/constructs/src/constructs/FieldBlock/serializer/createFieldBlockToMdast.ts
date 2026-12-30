@@ -1,8 +1,8 @@
 import type { Node } from 'mdast';
 
-import type { FieldBlock } from '../../../factories/index.js';
-import { tagsToMdast } from '../../../serializer/tags/index.js';
+import { tagsToMdast } from '../../../private/tags/index.js';
 import type { ConstructSerializer } from '../../types.js';
+import type { FieldBlock } from '../index.js';
 
 /**
  * Creates the `FieldBlock` serializer, which emits a strong label paragraph

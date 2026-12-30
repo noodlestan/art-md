@@ -1,4 +1,4 @@
-import type { NaturalExpression } from '../../../../../factories/index.js';
+import type { NaturalExpression } from '../../../../NaturalExpression/index.js';
 
 export function trimFieldEdges(value: NaturalExpression[]): typeof value {
 	const trimmed = [...value];

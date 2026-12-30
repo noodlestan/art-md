@@ -1,6 +1,6 @@
 import type { Text } from 'mdast';
 
-import type { Tag } from '../../factories/index.js';
+import type { Tag } from '../../constructs/Tag/index.js';
 
 import { tagToMdast } from './tagToMdast.js';
 

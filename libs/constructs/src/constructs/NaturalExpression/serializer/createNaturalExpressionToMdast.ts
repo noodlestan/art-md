@@ -1,7 +1,7 @@
 import type { Node } from 'mdast';
 
-import type { NaturalExpression } from '../../../factories/index.js';
 import type { ConstructSerializer } from '../../types.js';
+import type { NaturalExpression } from '../index.js';
 
 /**
  * Creates the `NaturalExpression` serializer, which emits a node shaped by

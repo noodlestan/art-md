@@ -3,7 +3,7 @@ import type { Paragraph } from 'mdast';
 import { fromMarkdown } from 'mdast-util-from-markdown';
 import { describe, expect, it, vi } from 'vitest';
 
-import { createFieldBlock } from '../../../../../factories/index.js';
+import { createFieldBlock } from '../../../index.js';
 
 import { createFieldBlockFromNode } from './createFieldBlockFromNode.js';
 

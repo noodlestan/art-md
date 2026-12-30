@@ -3,15 +3,12 @@ import { nodePosition } from '@art-md/primitives';
 import type { Node } from 'mdast';
 import { phrasing } from 'mdast-util-phrasing';
 
-import {
-	type NaturalBlock,
-	type NaturalExpression,
-	type Tag,
-	createNaturalBlock,
-} from '../../../../../factories/index.js';
-import { rawSlice } from '../../../../../parser/mdast/index.js';
-import { extractTags } from '../../../../../parser/tags/index.js';
+import { rawSlice } from '../../../../../private/mdast/index.js';
+import { extractTags } from '../../../../../private/tags/index.js';
+import type { NaturalExpression } from '../../../../NaturalExpression/index.js';
 import { createNaturalExpressionFromNode } from '../../../../NaturalExpression/parser/index.js';
+import type { Tag } from '../../../../Tag/index.js';
+import { type NaturalBlock, createNaturalBlock } from '../../../index.js';
 
 export function createNaturalBlockFromNode(node: Node, context: ParserVisitContext): NaturalBlock {
 	let children: (NaturalBlock | NaturalExpression)[] = [];

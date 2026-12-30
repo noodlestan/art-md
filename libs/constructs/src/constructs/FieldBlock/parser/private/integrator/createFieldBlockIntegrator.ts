@@ -1,5 +1,5 @@
-import type { FieldBlock } from '../../../../../factories/index.js';
 import type { ConstructIntegrator } from '../../../../types.js';
+import type { FieldBlock } from '../../../index.js';
 import { onBeforeConstruct } from '../helpers/onBeforeConstruct.js';
 
 export function createFieldBlockIntegrator(): ConstructIntegrator {
