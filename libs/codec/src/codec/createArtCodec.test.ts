@@ -1,4 +1,12 @@
-import type { FieldInline, NaturalBlock, SectionBlock } from '@art-md/constructs';
+import {
+	type FieldInline,
+	type NaturalBlock,
+	type SectionBlock,
+	createDocument,
+	createFieldInline,
+	createNaturalExpression,
+	createSectionBlock,
+} from '@art-md/constructs';
 import type { ConstructBase } from '@art-md/primitives';
 import { createParseContext, createSerializeContext } from '@art-md/primitives';
 import { describe, expect, it } from 'vitest';
@@ -175,5 +183,56 @@ describe('createArtCodec', () => {
 		const secondFactory = codec.getConstructFactory('SectionBlock');
 
 		expect(firstFactory).toBe(secondFactory);
+	});
+
+	it('WHEN building a checkout record from data round-trips heading and field values', () => {
+		const codec = createArtCodec();
+		const document = createDocument({
+			children: [
+				createSectionBlock({
+					name: 'Checkout: art-md',
+					depth: 2,
+					children: [
+						createFieldInline({
+							name: 'Repository',
+							children: [createNaturalExpression({ type: 'text', value: 'noodlestan/art-md' })],
+						}),
+						createFieldInline({
+							name: 'Location',
+							children: [
+								createNaturalExpression({ type: 'inlineCode', value: 'checkouts/art-md' }),
+							],
+						}),
+						createFieldInline({
+							name: 'Branch',
+							children: [createNaturalExpression({ type: 'inlineCode', value: 'main' })],
+						}),
+					],
+				}),
+			],
+		});
+
+		const serialized = codec.serialize(document);
+
+		expect(serialized.content).toContain('## Checkout: art-md');
+		expect(serialized.content).toContain('**Repository:** noodlestan/art-md');
+		expect(serialized.content).toContain('**Location:** `checkouts/art-md`');
+		expect(serialized.content).toContain('**Branch:** `main`');
+
+		const parsed = codec.parse(serialized.content);
+		const section = parsed.document.children.find(
+			(child): child is SectionBlock => child.construct === 'SectionBlock',
+		);
+
+		expect(section?.name).toBe('Checkout: art-md');
+
+		const fields = (section?.children ?? []).filter(
+			(child): child is FieldInline => child.construct === 'FieldInline',
+		);
+		const textByField = new Map(fields.map(field => [field.name, codec.toText(field)]));
+
+		expect(textByField.get('Repository')).toContain('noodlestan/art-md');
+		expect(textByField.get('Location')).toContain('checkouts/art-md');
+		expect(textByField.get('Branch')).toContain('main');
 	});
 });
