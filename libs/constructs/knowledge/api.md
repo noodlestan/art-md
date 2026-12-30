@@ -23,7 +23,7 @@ type FieldBlockFactoryData = {
 };
 ```
 
-Factories are collected in the `FACTORIES` registry (see [Exported Constants](#exported-constants)) so the parser and serializer can look them up by construct name.
+All seven factories and their `{Construct}FactoryData` types are exported by name from the package entry, so a consumer building records from data imports them directly. Factories are also collected in the `FACTORIES` registry (see [Exported Constants](#exported-constants)) so the parser and serializer can look them up by construct name.
 
 ## Construct Parser API
 
