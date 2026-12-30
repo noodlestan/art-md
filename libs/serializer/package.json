@@ -1,6 +1,6 @@
 {
   "name": "@art-md/serializer",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "Serializes Art AST back to markdown.",
   "keywords": [
     "library",
@@ -54,7 +54,7 @@
   },
   "dependencies": {
     "@art-md/primitives": "0.0.9",
-    "@art-md/constructs": "0.0.9",
+    "@art-md/constructs": "0.0.10",
     "mdast-util-to-markdown": "2.1.0"
   },
   "devDependencies": {
