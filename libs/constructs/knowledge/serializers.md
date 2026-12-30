@@ -4,45 +4,6 @@
 
 **Adding new constructs:** When a new construct is implemented that uses the serializer contract in a way not covered by the scenario below, add a new section here describing the pattern.
 
-## Layout
-
-Serializers live under `src/serializer/`. Each construct gets its own folder under `src/serializer/constructs/`, and shared tag helpers live in `src/serializer/tags/`.
-
-```
-src/serializer/
-├── constructs/          # one folder per construct serializer
-│   └── SectionBlock/
-│       ├── createSectionBlockToMdast.ts   # the ConstructSerializerFactory
-│       └── index.ts                       # public surface: exports the factory
-├── tags/                # tagToMdast, tagsToMdast — shared (#tag) serialization
-├── types.ts             # ConstructSerializer, ConstructSerializerFactory
-├── index.ts             # internal barrel
-└── public.ts            # CONSTRUCT_SERIALIZERS factory list
-```
-
-A construct folder is minimal — there is no `private/` split. The `index.ts` exports only the factory:
-
-```ts
-// src/serializer/constructs/SectionBlock/index.ts
-export { createSectionBlockToMdast } from './createSectionBlockToMdast';
-```
-
-The factory returns a `ConstructSerializer` with a single `toMdast(node, children)` method:
-
-```ts
-// src/serializer/constructs/SectionBlock/createSectionBlockToMdast.ts
-export function createSectionBlockToMdast(): ConstructSerializer {
-  return {
-    name: 'SectionBlock',
-    toMdast(node, _children) {
-      // ...build and return the mdast node
-    },
-  };
-}
-```
-
-The `tags/` folder holds the shared tag serialization helpers: `tagToMdast` (a single `(#name)` text node) and `tagsToMdast` (joins them into one text node).
-
 ## The Serializer Contract
 
 ```ts
@@ -89,4 +50,4 @@ toMdast(node, _children) {
 - What mdast node does the construct map to? (heading, paragraph, text, …)
 - Where do the already-converted `children` go?
 - Does the construct own tags? If so, serialize them with `tagsToMdast` in the right position.
-- Add the factory to `CONSTRUCT_SERIALIZERS` in `src/serializer/public.ts`.
+- Add the factory to `CONSTRUCT_SERIALIZERS` in `src/constants.ts`.

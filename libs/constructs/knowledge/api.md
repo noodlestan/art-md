@@ -23,7 +23,7 @@ type FieldBlockFactoryData = {
 };
 ```
 
-Factories are collected in the `CONSTRUCTS` registry (see [Registry](#registry)) so the parser and serializer can look them up by construct name.
+Factories are collected in the `FACTORIES` registry (see [Exported Constants](#exported-constants)) so the parser and serializer can look them up by construct name.
 
 ## Construct Parser API
 
@@ -91,6 +91,15 @@ type ConstructSerializerFactory = () => ConstructSerializer;
 ```
 
 The serializer's config holds a list of these factories. Each is instantiated during config setup and registered in a `Map<string, ConstructSerializer>` keyed by the construct name. This indirection allows the runtime construct parser to be configured (future use cases).
+
+## Exported Constants
+
+The registries are defined in `src/constants.ts` and re-exported from the package entry (`src/index.ts`). They are the only constants in the public API; internal constants such as the field-label pattern used by field detection stay private under `src/private/fields/`.
+
+- **`FACTORIES`** — the seven-entry registry of `{ name, factory }` pairs (`Document`, `FieldBlock`, `FieldInline`, `NaturalBlock`, `NaturalExpression`, `SectionBlock`, `Tag`) that the parser and serializer look up by construct name.
+- **`CONSTRUCT_PARSERS`** (`ConstructParserFactory[]`) — `[createFieldBlockParser, createFieldInlineParser, createSectionBlockParser]`, in claim order. `NaturalBlock` is deliberately excluded: it is the fallback, not a claimant.
+- **`DEFAULT_CONSTRUCT_PARSER`** — `createNaturalBlockParser`, the fallback parser for nodes no construct claims.
+- **`CONSTRUCT_SERIALIZERS`** (`ConstructSerializerFactory[]`) — the six `create{Construct}ToMdast` factories (`Document`, `FieldBlock`, `FieldInline`, `NaturalBlock`, `NaturalExpression`, `SectionBlock`). `Tag` has no serializer of its own; tag serialization lives in `src/private/tags/`.
 
 ## Construct Types
 
