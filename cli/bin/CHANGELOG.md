@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.0.4
+
+### Changed
+
+- **Exact dependency pins** — depends on `@art-md/codec@0.0.8` and `@art-md/primitives@0.0.9`.
+
 ## 0.0.3
 
 ### Changed
