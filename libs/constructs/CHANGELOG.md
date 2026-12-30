@@ -1,5 +1,20 @@
 # CHANGELOG
 
+## 0.0.10
+
+### Added
+
+- **Named factories** — `create{Construct}` factories and `{Construct}FactoryData` types exported from the package entry.
+
+### Fixed
+
+- **Inline-value serialization** — list children emit as bullet lists under the field; empty fields emit no stray `&#x20;`.
+
+### Changed
+
+- **Source layout** — regrouped by construct; registries in `src/constants.ts`; `src/index.ts` sole barrel. Public root surface preserved (plus the named exports above).
+- **Test-helper deep paths (breaking)** — restructured under `@art-md/constructs/test-helpers/*`; breaking for external deep imports, none in-repo.
+
 ## 0.0.9
 
 ### Changed

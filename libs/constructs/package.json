@@ -1,6 +1,6 @@
 {
   "name": "@art-md/constructs",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Construct factories for Art parser records.",
   "keywords": [
     "library",
