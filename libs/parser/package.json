@@ -1,6 +1,6 @@
 {
   "name": "@art-md/parser",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Parses context files and art modules into structured representations.",
   "keywords": [
     "library",
@@ -60,7 +60,7 @@
   },
   "dependencies": {
     "@art-md/primitives": "0.0.9",
-    "@art-md/constructs": "0.0.9",
+    "@art-md/constructs": "0.0.10",
     "mdast-util-from-markdown": "2.1.0",
     "unist-util-visit": "5.2.0"
   },
