@@ -1,6 +1,6 @@
 {
   "name": "@art-md/codec",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Configurable Art MD codec: parse and serialize Art MD",
   "keywords": [
     "library",
@@ -56,9 +56,9 @@
   },
   "dependencies": {
     "@art-md/primitives": "0.0.9",
-    "@art-md/constructs": "0.0.9",
-    "@art-md/parser": "0.0.9",
-    "@art-md/serializer": "0.0.8"
+    "@art-md/constructs": "0.0.10",
+    "@art-md/parser": "0.0.10",
+    "@art-md/serializer": "0.0.9"
   },
   "devDependencies": {
     "@noodlestan/purrfiles-extract": "0.0.1",
