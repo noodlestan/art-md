@@ -1,26 +1,23 @@
 # Guide: Art MD
 
-> Host and manage the Art MD packages and tools, and their knowledge and planning artefacts.
+> Host and manage the Art MD packages and tools, and their knowledge.
 
-Monorepo containing the Art MD roadmap and backlogs, language spec, knowledge, and library source code.
+Monorepo containing the language spec, knowledge, and library source code. Planning artefacts are maintained in the `artificials` repository at `plan/md/`.
 
-Uses Workflow: Planning Work with one backlog per package, coordinating with Workflow: Roadmapping from one project-wide roadmap.
+Planning is maintained in the `artificials` repository at `plan/md/`, using Workflow: Planning Work with one backlog per package, coordinating with Workflow: Roadmapping from one project-wide roadmap.
 
 ## Recommended Reading
 
 Agents SHOULD scan these files for relevant clarifications when faced with ambiguity or omissions that may result from missing definitions.
 
 - `_guide.md` — this file: system overview, layout, setup, verification.
-- `_records/project.art` — the project record.
-- `_records/repository.art` — the repository record.
+- `artificials/plan/md/_records/project.art` — the project record (planning side).
 
 ## Repository Layout
 
 ```
 _guide.md      — this file
-_backlog/      — plans, instructions, reports
-_records/      — project, repository, namespace, and license records
-_roadmap/      — project roadmap and architect briefing
+_records/      — repository, namespace, and license records
 knowledge/     — repository-level knowledge
 cli/           — CLI packages
 libs/          — library packages
@@ -32,10 +29,11 @@ tests/         — integration test packages
 
 Records are co-located with the resources they describe in `_records/` directories:
 
-- **Project:** `_records/project.art`
 - **Repository:** `_records/repository.art`
 - **Namespace:** `_records/namespace.art`
 - **License:** `_records/license.art`
+
+The project record lives on the planning side: `artificials/plan/md/_records/project.art`.
 
 ## Knowledge References
 
@@ -57,6 +55,11 @@ Read the convention indexes listed below and follow them when planning and execu
 
 The following conventions apply to all packages in this repository:
 
+- `./node_modules/@noodlestan/conventions-project-repository/art/index.md` — Project Repository conventions.
+- `./node_modules/@noodlestan/conventions-repository/art/index.md` — Repository conventions.
+- `./node_modules/@noodlestan/conventions-npm-manifest/art/index.md` — NPM Manifest conventions.
+- `./node_modules/@noodlestan/conventions-package/art/index.md` — Package conventions.
+- `./node_modules/@noodlestan/conventions-knowledge/art/index.md` — Knowledge conventions.
 - `./node_modules/@noodlestan/conventions-typescript/art/index.md` — TypeScript conventions.
 - `./node_modules/@noodlestan/conventions-unit-tests/art/index.md` — Unit Test conventions.
 
@@ -73,19 +76,9 @@ Projects in this repository use the following workflows:
 | **Executing Work** `$DOMAINS/work/workflows/executing-work/workflow.art`   | Organize work execution by sub-agents to produce completed, verified outcomes and feedback.       |
 | **Deploying** `$DOMAINS/deployments/workflows/deploying/workflow.art`      | Organizes deployment of artefacts in operations.                                                  |
 
-### Roadmapping
+### Roadmapping and Planning Work
 
-This repository maintains one repository level roadmap:
-
-- The roadmap lives at `_roadmap/` with subdirectories such as `/3-now` and `/4-next/`.
-- The short-term roadmapping focus is captured in `_roadmap/_parking-lot.md`.
-
-### Planning Work
-
-This repository maintains one repository level backlog:
-
-- The backlog lives at `_backlog/` with subdirectories such as `/3-now` and `/4-next/`.
-- The short-term focus is captured in `_backlog/_parking-lot.md`.
+Planning artefacts for this repository are maintained in the `artificials` repository at `plan/md/`, with its own `_roadmap/` and `_backlog/`. Do not add planning artefacts to this repository.
 
 ## Operating Instructions
 

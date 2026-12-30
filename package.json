@@ -1,7 +1,7 @@
 {
   "name": "noodlestan/art-md",
   "version": "0.0.1",
-  "description": "Monorepo containing the Art MD roadmap and backlogs, language spec, knowledge, and library source code.",
+  "description": "Monorepo containing the Art MD language spec, knowledge, and library source code.",
   "keywords": [
     "art",
     "markdown",
@@ -18,6 +18,17 @@
   "homepage": "https://art-md.noodlestan.org",
   "docs": "https://art-md.noodlestan.org/docs",
   "private": true,
+  "artDependencies": [
+    {
+      "type": "planning",
+      "repository": "noodlestan/artificials",
+      "url": "https://github.com/noodlestan/artificials.git",
+      "directory": "plan/md",
+      "roles": [
+        "primary"
+      ]
+    }
+  ],
   "engines": {
     "node": "^24.0.0",
     "npm": "^11.12.1"
@@ -53,6 +64,11 @@
     "ci": "npm run ci:root && turbo run ci"
   },
   "devDependencies": {
+    "@noodlestan/conventions-knowledge": "0.2.0",
+    "@noodlestan/conventions-npm-manifest": "0.2.0",
+    "@noodlestan/conventions-package": "0.2.0",
+    "@noodlestan/conventions-project-repository": "0.2.0",
+    "@noodlestan/conventions-repository": "0.2.0",
     "@noodlestan/conventions-typescript": "0.2.0",
     "@noodlestan/conventions-unit-tests": "0.1.0",
     "@noodlestan/esbuild": "0.1.1",
