@@ -1,6 +1,6 @@
 {
   "name": "@art-md/codec-tests",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Test scripts for the parser and serializer through the codec.",
   "keywords": [
     "art",
@@ -40,7 +40,7 @@
     "ci": "npm run build && npm run lint && npm run test"
   },
   "dependencies": {
-    "@art-md/codec": "0.0.7"
+    "@art-md/codec": "0.0.8"
   },
   "devDependencies": {
     "tsx": "4.23.15"
