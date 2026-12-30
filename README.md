@@ -17,16 +17,16 @@ Language specification and JavaScript libraries for extracting structured data i
 
 ## Packages
 
-| namespace | dir                | package               | description                                |
-| --------- | ------------------ | --------------------- | ------------------------------------------ |
-| `@art-md` | `spec/`            | `@art-md/spec`        | Art Language specification                 |
-| `@art-md` | `libs/primitives/` | `@art-md/primitives`  | Foundational types and utilities           |
-| `@art-md` | `libs/parser/`     | `@art-md/parser`      | Parses markdown/art to Art AST             |
-| `@art-md` | `libs/serializer/` | `@art-md/serializer`  | Serializes Art AST back to markdown        |
-| `@art-md` | `libs/constructs/` | `@art-md/constructs`  | Construct factories for Art parser records |
-| `@art-md` | `libs/codec/`      | `@art-md/codec`       | Configured codec implementation            |
-| `@art-md` | `cli/bin/`         | `@art-md/bin`         | CLI for parser/serialization. commands     |
-| `@art-md` | `tests/codec`      | `@art-md/codec-tests` | Test scripts for the parser and serializer |
+| dir                | package               | description                                |
+| ------------------ | --------------------- | ------------------------------------------ |
+| `spec/`            | `@art-md/spec`        | Art Language specification                 |
+| `libs/primitives/` | `@art-md/primitives`  | Foundational types and utilities           |
+| `libs/parser/`     | `@art-md/parser`      | Parses markdown/art to Art AST             |
+| `libs/serializer/` | `@art-md/serializer`  | Serializes Art AST back to markdown        |
+| `libs/constructs/` | `@art-md/constructs`  | Construct factories for Art parser records |
+| `libs/codec/`      | `@art-md/codec`       | Configured codec implementation            |
+| `cli/bin/`         | `@art-md/bin`         | CLI for parser/serialization. commands     |
+| `tests/codec`      | `@art-md/codec-tests` | Test scripts for the parser and serializer |
 
 ## Development
 
