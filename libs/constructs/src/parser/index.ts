@@ -5,9 +5,9 @@
  */
 export { createArtDocumentFromNode } from './document/index.js';
 
-export * from './constructs/FieldBlock/index.js';
-export * from './constructs/FieldInline/index.js';
-export * from './constructs/NaturalBlock/index.js';
-export * from './constructs/SectionBlock/index.js';
+export * from '../constructs/FieldBlock/parser/index.js';
+export * from '../constructs/FieldInline/parser/index.js';
+export * from '../constructs/NaturalBlock/parser/index.js';
+export * from '../constructs/SectionBlock/parser/index.js';
 
-export type * from './types.js';
+export type * from '../constructs/types.js';
