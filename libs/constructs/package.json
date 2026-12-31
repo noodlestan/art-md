@@ -1,6 +1,6 @@
 {
   "name": "@art-md/constructs",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "description": "Construct factories for Art parser records.",
   "keywords": [
     "library",
@@ -61,7 +61,7 @@
     "mdast-util-phrasing": "4.1.0"
   },
   "devDependencies": {
-    "@noodlestan/purrfiles-extract": "0.0.1",
+    "@noodlestan/purrfiles-extract": "0.0.2",
     "@purrception/source-fs": "0.1.1",
     "@types/mdast": "4.0.4",
     "@types/unist": "3.0.3",

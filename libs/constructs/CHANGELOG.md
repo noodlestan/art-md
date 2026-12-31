@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.0.11
+
+### Changed
+
+- **Extraction** — `dist/meta.json` now emits `construct` entities with per-part symbols (`factory`/`parser`/`serializer`) instead of per-directory fragment modules; `helpers` remains a module entity.
+
 ## 0.0.10
 
 ### Added
