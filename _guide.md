@@ -2,21 +2,18 @@
 
 > Host and manage the Art MD packages and tools, and their knowledge.
 
-Monorepo containing the language spec, knowledge, and library source code. Planning artefacts are maintained in the `artificials` repository at `plan/md/`.
-
-Planning is maintained in the `artificials` repository at `plan/md/`, using Workflow: Planning Work with one backlog per package, coordinating with Workflow: Roadmapping from one project-wide roadmap.
+Monorepo containing the Art MD language spec, knowledge, and library source code.
 
 ## Recommended Reading
 
 Agents SHOULD scan these files for relevant clarifications when faced with ambiguity or omissions that may result from missing definitions.
 
 - `_guide.md` — this file: system overview, layout, setup, verification.
-- `artificials/plan/md/_records/project.art` — the project record (planning side).
+- `knowledge/index.md` — use cases, principles, and designs for the commands and session monitoring.
 
 ## Repository Layout
 
 ```
-_guide.md      — this file
 _records/      — repository, namespace, and license records
 knowledge/     — repository-level knowledge
 cli/           — CLI packages
@@ -64,17 +61,6 @@ The following conventions apply to all packages in this repository:
 - `./node_modules/@noodlestan/conventions-unit-tests/art/index.md` — Unit Test conventions.
 
 In case of ambiguity or conflict applying conventions, follow links from the convention indexes to extended convention files and read the examples there for what to follow and what to avoid.
-
-## Workflows
-
-Projects in this repository use the following workflows:
-
-| Workflow / Path                                                            | Purpose                                                                                           |
-| -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| **Planning Work** `$DOMAINS/work/workflows/planning-work/workflow.art`     | Create and manage work item lifecycles, collecting operational instructions according to context. |
-| **Delegating Work** `$DOMAINS/work/workflows/delegating-work/workflow.art` | Organize work delegation to sub-agents with validation, execution, and verification.              |
-| **Executing Work** `$DOMAINS/work/workflows/executing-work/workflow.art`   | Organize work execution by sub-agents to produce completed, verified outcomes and feedback.       |
-| **Deploying** `$DOMAINS/deployments/workflows/deploying/workflow.art`      | Organizes deployment of artefacts in operations.                                                  |
 
 ### Roadmapping and Planning Work
 
