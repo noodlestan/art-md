@@ -2,9 +2,9 @@
 
 ## Package: Bin
 
-**Purpose:** CLI that exposes parser and serializer as commands.
+**Purpose:** Parse and serialize Art MD from the command line.
 
-**Description:** Owns the `art-codec`, `art-parse`, and `art-serialize` entry points.
+**Description:** CLI that exposes the Art MD codec, parser, and serializer as commands.
 
 **Owner:** Project: Art MD
 

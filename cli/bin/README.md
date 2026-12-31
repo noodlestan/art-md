@@ -6,7 +6,15 @@ CLI that exposes the Art MD codec, parser, and serializer as commands.
 
 This package is part of the [Art MD](https://art-md.noodlestan.org) project.
 
-## Commands
+## Installation
+
+```bash
+npm install -g @art-md/bin
+```
+
+## Usage
+
+### Commands
 
 | command         | bin entry              | role                                           |
 | --------------- | ---------------------- | ---------------------------------------------- |
@@ -18,7 +26,7 @@ Every command reads from a file or from stdin, writes its result to stdout, and 
 progress to stderr. Each is a self-executing entry point under `src/bin/`, built into its
 own bundle.
 
-## art-parse
+#### art-parse
 
 Parses Art MD markdown into an Art MD document and writes the document as JSON.
 
@@ -69,7 +77,7 @@ $ art-parse release-notes.art --write release-notes.json
 | `-w, --write <file>`  | Write the result to a file instead of stdout. |
 | `-h, --help`          | Display help for the command.                 |
 
-## art-serialize
+#### art-serialize
 
 Serializes an Art MD document back into markdown and writes the markdown to stdout. The
 input is a document as produced by `art-parse`.
@@ -109,7 +117,7 @@ $ art-serialize release-notes.json --write release-notes.art
 
 It takes the same options as `art-parse`.
 
-## art-codec
+#### art-codec
 
 Runs either operation through one command, as `parse` and `serialize` subcommands.
 
