@@ -60,7 +60,7 @@
   },
   "dependencies": {
     "@art-md/primitives": "0.0.9",
-    "@art-md/constructs": "0.0.10",
+    "@art-md/constructs": "0.0.11",
     "mdast-util-from-markdown": "2.1.0",
     "unist-util-visit": "5.2.0"
   },

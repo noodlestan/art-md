@@ -1,13 +1,19 @@
 import { mkdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-import { createModuleEntityExtractor } from '@noodlestan/purrfiles-extract';
+import {
+	createConstructEntityExtractor,
+	createModuleEntityExtractor,
+} from '@noodlestan/purrfiles-extract';
 import { extractEntitiesFromFileSystem } from '@purrception/source-fs';
 
 async function main() {
 	const extracted = await extractEntitiesFromFileSystem({
 		rootDir: 'src/',
-		extractors: [createModuleEntityExtractor({ ignore: ['private', 'test'] })],
+		extractors: [
+			createModuleEntityExtractor({ ignore: ['private', 'test', 'constructs'] }),
+			createConstructEntityExtractor({ root: 'constructs' }),
+		],
 		meta: { package: '@art-md/constructs' },
 	});
 
