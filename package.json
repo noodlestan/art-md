@@ -61,9 +61,11 @@
     "lint:fix": "prettier . -c --write",
     "extract": "turbo run extract",
     "ci:root": "npm run lint",
-    "ci": "npm run ci:root && turbo run ci"
+    "ci": "npm run ci:root && turbo run ci",
+    "peer:check": "commons-peer-cli check"
   },
   "devDependencies": {
+    "@noodle-commons/peer": "0.1.0",
     "@noodlestan/conventions-knowledge": "0.2.0",
     "@noodlestan/conventions-npm-manifest": "0.2.0",
     "@noodlestan/conventions-package": "0.2.0",

@@ -92,16 +92,6 @@ Run from the repository root (monorepo):
 npm ci # to install dependencies.
 ```
 
-### Operating Instructions: Verifying Completion
-
-**Instructions:**
-
-Runs automatically on pre-commit hook (from the repository root):
-
-```bash
-npm run ci # lint, test and build
-```
-
 ### Operating Instructions: Verifying Step
 
 **Instructions:**
@@ -113,3 +103,14 @@ npm run test # runs test-parser and test-serializer against stable fixtures
 ```
 
 To learn how to debug failed tests, read `./knowledge/design/art-md-fixture-tests.md`.
+
+### Operating Instructions: Verifying Completion
+
+**Instructions:**
+
+Runs automatically on pre-commit hook (from the repository root):
+
+```bash
+npm run ci # lint, test and build
+npm run peer:check # enforces Noodlestan commons conventions
+```

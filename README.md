@@ -36,6 +36,7 @@ Language specification and JavaScript libraries for extracting structured data i
 - **$** `npm run turbo test` — Run tests in all packages.
 - **$** `npm run turbo lint` — Lint all packages (Prettier + ESLint).
 - **$** `npm run ci` — Run all CI scripts in all packages.
+- **$** `npm run peer:check` — Enforce Noodlestan Commons conventions.
 
 ## License
 
