@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.0.10
+
+### Fixed
+
+- **Qualified module names in published meta:** nested modules are now named by their root-relative path (`parser/context`, `serializer/context`, `parser/helpers`) instead of the bare directory basename. Previously both `context` modules collided on the name `context` and one was dropped by docs consumers. Top-level module names are unchanged.
+
 ## 0.0.9
 
 ### Changed
