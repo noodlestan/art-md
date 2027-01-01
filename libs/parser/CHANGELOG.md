@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 0.0.11
+
+### Added
+
+- **Constants in meta:** the `mdast` module now declares `BLOCK_TYPES` (`Set<string>`) with its description in `dist/meta.json`.
+
+### Fixed
+
+- **Qualified context links:** `ParseContext` and `ParserVisitContext` links now target `@art-md/primitives:parser/context`.
+
 ## 0.0.10
 
 ### Changed
