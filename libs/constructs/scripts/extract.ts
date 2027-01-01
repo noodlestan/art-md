@@ -4,6 +4,7 @@ import path from 'node:path';
 import {
 	createConstructEntityExtractor,
 	createModuleEntityExtractor,
+	createPackageEntityExtractor,
 } from '@noodlestan/purrfiles-extract';
 import { extractEntitiesFromFileSystem } from '@purrception/source-fs';
 
@@ -13,6 +14,7 @@ async function main() {
 		extractors: [
 			createModuleEntityExtractor({ ignore: ['private', 'test', 'constructs'] }),
 			createConstructEntityExtractor({ root: 'constructs' }),
+			createPackageEntityExtractor(),
 		],
 		meta: { package: '@art-md/constructs' },
 	});

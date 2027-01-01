@@ -56,7 +56,7 @@
     "ci": "npm run build && npm run lint && npm run test:ci"
   },
   "devDependencies": {
-    "@noodlestan/purrfiles-extract": "0.0.3",
+    "@noodlestan/purrfiles-extract": "0.0.4",
     "@purrception/source-fs": "0.1.1",
     "@types/mdast": "4.0.4",
     "@types/unist": "3.0.3",

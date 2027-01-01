@@ -61,7 +61,7 @@
     "@art-md/serializer": "0.0.9"
   },
   "devDependencies": {
-    "@noodlestan/purrfiles-extract": "0.0.1",
+    "@noodlestan/purrfiles-extract": "0.0.4",
     "@purrception/source-fs": "0.1.1",
     "tsx": "4.23.15",
     "vitest": "5.0.5"

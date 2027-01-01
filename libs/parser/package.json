@@ -65,8 +65,8 @@
     "unist-util-visit": "5.2.0"
   },
   "devDependencies": {
-    "@noodlestan/purrfiles-extract": "0.0.1",
-    "@purrception/lang-ts-extract": "0.1.1",
+    "@noodlestan/purrfiles-extract": "0.0.4",
+    "@purrception/lang-ts-extract": "0.2.0",
     "@purrception/source-fs": "0.1.1",
     "@types/mdast": "4.0.4",
     "@types/unist": "3.0.3",
