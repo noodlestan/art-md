@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 0.0.12
+
+### Added
+
+- **Package constants in meta:** `dist/meta.json` includes a `package` entity named `constants` with `FACTORIES`, `CONSTRUCT_PARSERS`, `DEFAULT_CONSTRUCT_PARSER`, and `CONSTRUCT_SERIALIZERS`.
+
+### Fixed
+
+- **Parser factory descriptions in meta:** `createFieldBlockParser`, `createFieldInlineParser`, `createNaturalBlockParser`, and `createSectionBlockParser` now carry their descriptions in `dist/meta.json`.
+
 ## 0.0.11
 
 ### Changed
