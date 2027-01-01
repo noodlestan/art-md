@@ -4,7 +4,7 @@ import type { ArtDocument, ParserVisitContext } from '@art-md/primitives';
  * Mutable visit state threaded through the document build.
  *
  * Extends the public
- * {@link @art-md/primitives:context#ParserVisitContext} with the
+ * {@link @art-md/primitives:parser/context#ParserVisitContext} with the
  * {@link @art-md/primitives:document#ArtDocument} currently being assembled, so
  * construct parsers can append to the document without receiving it as an
  * argument.

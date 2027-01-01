@@ -12,7 +12,7 @@ import type { DocumentVisitContext } from './types.js';
  * construct parsers can read where they came from.
  *
  * This is the bridge between the caller-supplied
- * {@link @art-md/primitives:context#ParseContext} and the mutable
+ * {@link @art-md/primitives:parser/context#ParseContext} and the mutable
  * {@link DocumentVisitContext} that `buildDocument` walks. It is internal —
  * `parse` owns the call.
  *
