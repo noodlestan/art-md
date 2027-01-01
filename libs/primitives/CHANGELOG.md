@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.0.11
+
+### Fixed
+
+- **Interface descriptions in meta:** `ArtCodec`, `ParseResult`, `SerializeResult`, `ArtContentSource`, and `ArtDocumentSource` now carry their descriptions in `dist/meta.json`.
+
 ## 0.0.10
 
 ### Fixed

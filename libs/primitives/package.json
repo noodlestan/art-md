@@ -1,6 +1,6 @@
 {
   "name": "@art-md/primitives",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "description": "Foundational types and utilities for Art modules.",
   "keywords": [
     "library",
